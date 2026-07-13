@@ -1,0 +1,801 @@
+Rank,Name,Platform,Year,Genre,Publisher,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales
+1,Game Title 1,X360,2021,Misc,Sega,1.14,0.31,0.29,0.02,1.76
+2,Game Title 2,PC,2019,Action,Bethesda,0.14,1.0,0.68,0.04,1.86
+3,Game Title 3,3DS,2020,Role-Playing,Ubisoft,0.78,0.01,0.0,0.16,0.95
+4,Game Title 4,Wii,2025,Misc,Sony,0.3,0.0,0.27,0.06,0.63
+5,Game Title 5,Wii,2013,Action,Nintendo,0.16,0.11,0.1,0.23,0.6
+6,Game Title 6,X360,2013,Simulation,Nintendo,0.71,0.08,0.31,0.04,1.14
+7,Game Title 7,X360,2020,Shooter,Electronic Arts,0.16,0.26,0.13,0.06,0.61
+8,Game Title 8,PS3,2016,Shooter,Nintendo,0.43,0.22,0.42,0.08,1.15
+9,Game Title 9,PC,2025,Platform,Nintendo,0.45,0.77,0.24,0.01,1.47
+10,Game Title 10,PS4,2013,Role-Playing,Electronic Arts,0.85,0.78,0.2,0.04,1.87
+11,Game Title 11,Switch,2024,Action,Electronic Arts,0.34,0.5,0.46,0.02,1.32
+12,Game Title 12,Wii,2023,Role-Playing,Nintendo,0.45,0.37,0.07,0.04,0.93
+13,Game Title 13,PS4,2016,Platform,Nintendo,0.16,0.01,0.36,0.02,0.55
+14,Game Title 14,XOne,2022,Misc,Sega,0.5,0.15,0.42,0.14,1.21
+15,Game Title 15,3DS,2012,Role-Playing,Sony,0.35,0.28,0.38,0.16,1.17
+16,Game Title 16,X360,2011,Role-Playing,Sony,0.4,0.12,0.07,0.14,0.73
+17,Game Title 17,X360,2020,Action,Electronic Arts,0.48,0.61,0.08,0.1,1.27
+18,Game Title 18,X360,2016,Misc,Sega,1.89,0.55,0.27,0.19,2.9
+19,Game Title 19,Wii,2021,Simulation,Ubisoft,0.17,0.6,0.1,0.05,0.92
+20,Game Title 20,X360,2022,Role-Playing,Activision,0.07,0.19,0.25,0.08,0.59
+21,Game Title 21,PS4,2013,Misc,Bethesda,0.6,0.7,0.24,0.2,1.74
+22,Game Title 22,PS3,2019,Simulation,Take-Two,0.28,0.23,0.38,0.03,0.92
+23,Game Title 23,PC,2021,Platform,Activision,0.35,1.09,0.24,0.16,1.84
+24,Game Title 24,X360,2011,Role-Playing,Electronic Arts,0.57,0.63,0.49,0.24,1.93
+25,Game Title 25,PS3,2012,Misc,Take-Two,0.34,0.97,0.36,0.21,1.88
+26,Game Title 26,PS3,2010,Misc,Nintendo,0.26,1.19,0.04,0.25,1.74
+27,Game Title 27,Switch,2015,Sports,Electronic Arts,0.14,0.56,0.46,0.16,1.32
+28,Game Title 28,PS4,2013,Action,Take-Two,0.45,0.39,0.09,0.15,1.08
+29,Game Title 29,XOne,2013,Action,Ubisoft,0.92,1.03,0.51,0.07,2.53
+30,Game Title 30,Wii,2012,Role-Playing,Nintendo,0.83,0.37,0.45,0.0,1.65
+31,Game Title 31,PC,2016,Action,Bethesda,0.27,1.18,0.01,0.24,1.7
+32,Game Title 32,3DS,2018,Simulation,Activision,0.81,0.02,0.73,0.03,1.59
+33,Game Title 33,X360,2014,Simulation,Sony,0.0,0.64,0.13,0.17,0.94
+34,Game Title 34,X360,2021,Role-Playing,Sony,0.38,0.11,0.35,0.18,1.02
+35,Game Title 35,XOne,2022,Misc,Electronic Arts,0.53,0.53,0.17,0.4,1.63
+36,Game Title 36,XOne,2016,Simulation,Nintendo,1.76,0.48,0.17,0.43,2.84
+37,Game Title 37,PS3,2014,Platform,Nintendo,0.19,0.27,0.22,0.1,0.78
+38,Game Title 38,Wii,2012,Role-Playing,Nintendo,0.9,0.67,0.08,0.49,2.14
+39,Game Title 39,XOne,2020,Role-Playing,Activision,0.56,0.23,0.44,0.05,1.28
+40,Game Title 40,Switch,2012,Simulation,Sega,0.63,0.44,0.19,0.25,1.51
+41,Game Title 41,X360,2010,Racing,Electronic Arts,0.72,0.25,0.09,0.2,1.26
+42,Game Title 42,Wii,2020,Role-Playing,Sony,0.3,0.48,0.19,0.07,1.04
+43,Game Title 43,PS4,2023,Sports,Sony,0.22,0.27,0.48,0.26,1.23
+44,Game Title 44,X360,2015,Misc,Sony,0.4,0.45,0.19,0.0,1.04
+45,Game Title 45,PS3,2019,Racing,Ubisoft,0.41,0.72,0.12,0.18,1.43
+46,Game Title 46,Switch,2018,Simulation,Activision,0.77,1.11,0.27,0.1,2.25
+47,Game Title 47,X360,2023,Role-Playing,Take-Two,0.02,0.35,0.24,0.09,0.7
+48,Game Title 48,PS3,2018,Platform,Activision,0.32,0.28,0.14,0.19,0.93
+49,Game Title 49,XOne,2025,Action,Sony,1.34,1.0,0.16,0.47,2.97
+50,Game Title 50,X360,2018,Simulation,Take-Two,0.51,0.72,0.31,0.26,1.8
+51,Game Title 51,PC,2013,Role-Playing,Electronic Arts,0.03,0.29,0.24,0.17,0.73
+52,Game Title 52,X360,2016,Simulation,Nintendo,0.88,0.2,0.3,0.26,1.64
+53,Game Title 53,PC,2021,Shooter,Bethesda,0.64,0.29,0.06,0.41,1.4
+54,Game Title 54,X360,2010,Misc,Nintendo,0.29,0.25,0.37,0.17,1.08
+55,Game Title 55,Switch,2022,Racing,Sega,0.84,0.23,0.27,0.32,1.66
+56,Game Title 56,3DS,2020,Platform,Ubisoft,1.92,1.12,0.34,0.28,3.66
+57,Game Title 57,3DS,2023,Racing,Sony,0.41,0.14,0.4,0.07,1.02
+58,Game Title 58,PC,2021,Racing,Sega,0.48,0.66,0.05,0.16,1.35
+59,Game Title 59,Switch,2013,Sports,Electronic Arts,0.12,0.1,0.33,0.11,0.66
+60,Game Title 60,Wii,2016,Platform,Sony,0.27,0.33,0.08,0.19,0.87
+61,Game Title 61,Wii,2013,Shooter,Electronic Arts,0.93,0.53,0.62,0.03,2.11
+62,Game Title 62,PS4,2018,Action,Bethesda,1.09,0.58,0.06,0.04,1.77
+63,Game Title 63,XOne,2023,Shooter,Sega,0.24,0.34,0.3,0.01,0.89
+64,Game Title 64,XOne,2010,Sports,Electronic Arts,0.85,0.19,0.1,0.34,1.48
+65,Game Title 65,Switch,2025,Shooter,Bethesda,1.11,1.48,0.21,0.03,2.83
+66,Game Title 66,Switch,2021,Role-Playing,Sega,0.54,0.67,0.36,0.2,1.77
+67,Game Title 67,XOne,2012,Platform,Sony,0.16,0.68,0.11,0.05,1.0
+68,Game Title 68,3DS,2012,Racing,Bethesda,1.44,0.04,0.22,0.16,1.86
+69,Game Title 69,X360,2016,Misc,Activision,0.78,0.36,0.34,0.23,1.71
+70,Game Title 70,PC,2020,Platform,Nintendo,0.08,0.76,0.09,0.38,1.31
+71,Game Title 71,X360,2018,Simulation,Ubisoft,0.85,0.17,0.01,0.32,1.35
+72,Game Title 72,3DS,2010,Platform,Electronic Arts,0.31,0.69,0.47,0.0,1.47
+73,Game Title 73,Wii,2022,Racing,Ubisoft,0.54,0.89,0.0,0.06,1.49
+74,Game Title 74,Switch,2025,Platform,Ubisoft,1.26,0.44,0.29,0.03,2.02
+75,Game Title 75,X360,2021,Misc,Bethesda,0.58,0.08,0.25,0.01,0.92
+76,Game Title 76,3DS,2013,Role-Playing,Take-Two,0.68,0.46,0.31,0.12,1.57
+77,Game Title 77,3DS,2019,Platform,Sega,1.3,0.49,0.5,0.17,2.46
+78,Game Title 78,Switch,2017,Racing,Sega,0.59,0.81,0.17,0.39,1.96
+79,Game Title 79,XOne,2015,Misc,Bethesda,0.21,0.65,0.23,0.08,1.17
+80,Game Title 80,PC,2019,Racing,Electronic Arts,0.05,0.82,0.02,0.2,1.09
+81,Game Title 81,XOne,2018,Action,Bethesda,0.27,0.89,0.04,0.09,1.29
+82,Game Title 82,Wii,2016,Shooter,Sony,0.22,0.43,0.33,0.3,1.28
+83,Game Title 83,X360,2014,Sports,Sony,0.34,0.61,0.05,0.19,1.19
+84,Game Title 84,PS4,2023,Role-Playing,Sega,0.64,0.53,0.39,0.34,1.9
+85,Game Title 85,PS3,2025,Action,Activision,0.6,0.47,0.24,0.02,1.33
+86,Game Title 86,X360,2020,Misc,Sega,0.63,1.16,0.17,0.22,2.18
+87,Game Title 87,Switch,2018,Racing,Activision,0.26,0.88,0.15,0.05,1.34
+88,Game Title 88,PC,2012,Role-Playing,Electronic Arts,1.45,0.27,0.15,0.11,1.98
+89,Game Title 89,3DS,2016,Sports,Electronic Arts,0.49,0.08,0.03,0.2,0.8
+90,Game Title 90,PC,2010,Action,Sega,0.01,0.17,0.22,0.09,0.49
+91,Game Title 91,Wii,2024,Role-Playing,Electronic Arts,0.92,0.24,0.13,0.01,1.3
+92,Game Title 92,Wii,2017,Simulation,Sega,0.17,1.08,0.11,0.15,1.51
+93,Game Title 93,Switch,2022,Shooter,Ubisoft,0.98,0.14,0.11,0.2,1.43
+94,Game Title 94,PC,2015,Racing,Electronic Arts,0.7,0.56,0.16,0.07,1.49
+95,Game Title 95,PC,2024,Sports,Take-Two,1.27,0.76,0.02,0.09,2.14
+96,Game Title 96,Wii,2014,Platform,Sony,0.33,1.0,0.26,0.23,1.82
+97,Game Title 97,Switch,2015,Sports,Activision,0.4,0.69,0.32,0.14,1.55
+98,Game Title 98,3DS,2024,Misc,Bethesda,0.31,0.44,0.03,0.06,0.84
+99,Game Title 99,Switch,2018,Shooter,Ubisoft,0.15,0.61,0.18,0.09,1.03
+100,Game Title 100,3DS,2021,Action,Activision,0.98,0.28,0.13,0.09,1.48
+101,Game Title 101,XOne,2024,Role-Playing,Activision,0.8,0.92,0.07,0.29,2.08
+102,Game Title 102,PC,2024,Role-Playing,Bethesda,0.65,1.08,0.26,0.38,2.37
+103,Game Title 103,PC,2011,Misc,Electronic Arts,1.41,0.43,0.31,0.18,2.33
+104,Game Title 104,Wii,2022,Role-Playing,Electronic Arts,0.92,0.02,0.16,0.31,1.41
+105,Game Title 105,PS3,2022,Action,Nintendo,1.2,0.02,0.33,0.2,1.75
+106,Game Title 106,Switch,2016,Simulation,Electronic Arts,0.04,0.22,0.16,0.27,0.69
+107,Game Title 107,Switch,2022,Role-Playing,Sega,0.86,0.83,0.26,0.04,1.99
+108,Game Title 108,PS3,2013,Role-Playing,Ubisoft,0.89,0.19,0.73,0.2,2.01
+109,Game Title 109,Wii,2019,Simulation,Take-Two,0.27,0.31,0.05,0.3,0.93
+110,Game Title 110,PS3,2011,Shooter,Nintendo,0.39,0.46,0.17,0.22,1.24
+111,Game Title 111,PS3,2021,Action,Sega,0.81,0.94,0.35,0.04,2.14
+112,Game Title 112,PS4,2019,Racing,Take-Two,1.59,0.49,0.2,0.03,2.31
+113,Game Title 113,PS4,2021,Sports,Sega,0.39,0.62,0.03,0.2,1.24
+114,Game Title 114,PS4,2015,Shooter,Ubisoft,0.97,0.28,0.11,0.2,1.56
+115,Game Title 115,Wii,2019,Role-Playing,Electronic Arts,0.3,0.38,0.12,0.21,1.01
+116,Game Title 116,PC,2021,Misc,Sony,0.16,0.61,0.41,0.09,1.27
+117,Game Title 117,Switch,2013,Platform,Sony,0.47,0.31,0.34,0.39,1.51
+118,Game Title 118,3DS,2016,Simulation,Activision,1.72,0.04,0.33,0.32,2.41
+119,Game Title 119,XOne,2016,Role-Playing,Sega,0.02,1.08,0.25,0.15,1.5
+120,Game Title 120,PC,2024,Racing,Sony,1.08,0.27,0.38,0.13,1.86
+121,Game Title 121,XOne,2013,Misc,Sega,1.24,0.43,0.28,0.32,2.27
+122,Game Title 122,PC,2023,Racing,Activision,0.87,0.78,0.39,0.1,2.14
+123,Game Title 123,PS4,2013,Misc,Bethesda,0.23,1.08,0.32,0.01,1.64
+124,Game Title 124,3DS,2024,Action,Activision,0.18,0.03,0.11,0.16,0.48
+125,Game Title 125,XOne,2021,Misc,Sega,0.62,0.25,0.07,0.06,1.0
+126,Game Title 126,PS4,2018,Misc,Sony,0.01,0.53,0.48,0.13,1.15
+127,Game Title 127,PS3,2023,Sports,Nintendo,0.56,0.81,0.39,0.01,1.77
+128,Game Title 128,X360,2022,Simulation,Take-Two,0.95,0.14,0.06,0.09,1.24
+129,Game Title 129,PS3,2023,Racing,Activision,0.32,0.01,0.17,0.51,1.01
+130,Game Title 130,Switch,2020,Racing,Activision,0.39,0.84,0.33,0.11,1.67
+131,Game Title 131,X360,2016,Racing,Ubisoft,0.61,0.32,0.35,0.36,1.64
+132,Game Title 132,PS4,2021,Sports,Electronic Arts,0.5,1.04,0.05,0.31,1.9
+133,Game Title 133,3DS,2014,Simulation,Take-Two,1.2,0.74,0.1,0.21,2.25
+134,Game Title 134,PS3,2016,Shooter,Take-Two,0.61,0.33,0.03,0.13,1.1
+135,Game Title 135,PC,2011,Misc,Activision,0.28,0.72,0.29,0.01,1.3
+136,Game Title 136,Switch,2020,Role-Playing,Sony,0.95,0.06,0.64,0.19,1.84
+137,Game Title 137,PS4,2024,Racing,Electronic Arts,0.51,0.01,0.45,0.05,1.02
+138,Game Title 138,PC,2010,Role-Playing,Ubisoft,0.82,0.52,0.11,0.08,1.53
+139,Game Title 139,PS4,2019,Platform,Bethesda,0.9,0.32,0.15,0.2,1.57
+140,Game Title 140,PS4,2021,Role-Playing,Sega,2.11,0.84,0.07,0.12,3.14
+141,Game Title 141,PC,2018,Racing,Electronic Arts,0.89,0.48,0.17,0.2,1.74
+142,Game Title 142,X360,2023,Action,Nintendo,1.17,1.2,0.21,0.14,2.72
+143,Game Title 143,PC,2022,Simulation,Take-Two,0.26,0.77,0.25,0.38,1.66
+144,Game Title 144,PS4,2023,Action,Activision,0.69,0.72,0.14,0.12,1.67
+145,Game Title 145,Switch,2020,Platform,Take-Two,2.36,0.18,0.37,0.01,2.92
+146,Game Title 146,Wii,2012,Action,Sega,0.65,0.4,0.62,0.11,1.78
+147,Game Title 147,3DS,2010,Sports,Electronic Arts,0.14,0.56,0.01,0.32,1.03
+148,Game Title 148,X360,2023,Action,Sega,1.14,0.65,0.44,0.2,2.43
+149,Game Title 149,PC,2018,Role-Playing,Activision,0.38,0.07,0.19,0.08,0.72
+150,Game Title 150,Wii,2014,Platform,Ubisoft,0.31,0.44,0.01,0.09,0.85
+151,Game Title 151,PC,2024,Racing,Take-Two,0.67,0.64,0.53,0.46,2.3
+152,Game Title 152,XOne,2016,Role-Playing,Activision,0.38,0.53,0.16,0.14,1.21
+153,Game Title 153,X360,2013,Shooter,Bethesda,1.11,0.12,0.29,0.14,1.66
+154,Game Title 154,X360,2024,Sports,Activision,0.27,0.27,0.29,0.07,0.9
+155,Game Title 155,PC,2017,Racing,Activision,1.05,0.52,0.29,0.08,1.94
+156,Game Title 156,Wii,2014,Role-Playing,Ubisoft,1.37,0.58,0.13,0.18,2.26
+157,Game Title 157,PC,2014,Misc,Sony,0.22,0.7,0.35,0.09,1.36
+158,Game Title 158,X360,2014,Action,Sega,0.24,0.58,0.21,0.06,1.09
+159,Game Title 159,Wii,2013,Sports,Activision,0.03,0.28,0.32,0.03,0.66
+160,Game Title 160,Wii,2021,Action,Nintendo,1.53,0.11,0.27,0.07,1.98
+161,Game Title 161,PS3,2010,Shooter,Electronic Arts,0.78,0.16,0.22,0.11,1.27
+162,Game Title 162,XOne,2015,Role-Playing,Take-Two,0.72,0.6,0.17,0.06,1.55
+163,Game Title 163,Wii,2010,Action,Electronic Arts,0.27,1.02,0.76,0.05,2.1
+164,Game Title 164,PS3,2015,Misc,Electronic Arts,1.03,0.11,0.32,0.16,1.62
+165,Game Title 165,3DS,2024,Action,Activision,0.29,0.35,0.15,0.27,1.06
+166,Game Title 166,Wii,2015,Simulation,Ubisoft,1.19,0.19,0.12,0.13,1.63
+167,Game Title 167,PS3,2021,Shooter,Activision,0.02,0.08,0.14,0.27,0.51
+168,Game Title 168,PS4,2020,Racing,Electronic Arts,0.64,0.01,0.25,0.27,1.17
+169,Game Title 169,Switch,2025,Sports,Bethesda,0.0,0.3,0.04,0.01,0.35
+170,Game Title 170,PS4,2022,Sports,Activision,1.12,0.09,0.25,0.03,1.49
+171,Game Title 171,PS4,2023,Platform,Ubisoft,0.75,0.08,0.63,0.27,1.73
+172,Game Title 172,PC,2015,Misc,Sony,1.22,0.36,0.05,0.17,1.8
+173,Game Title 173,PS3,2018,Platform,Sony,0.03,0.26,0.11,0.1,0.5
+174,Game Title 174,PS3,2024,Simulation,Activision,0.05,0.9,0.18,0.32,1.45
+175,Game Title 175,PS4,2020,Action,Sega,0.65,0.03,0.18,0.13,0.99
+176,Game Title 176,3DS,2012,Shooter,Activision,0.95,0.03,0.13,0.04,1.15
+177,Game Title 177,PS4,2018,Platform,Sega,1.04,0.17,0.31,0.01,1.53
+178,Game Title 178,PS4,2021,Action,Bethesda,0.74,0.79,0.52,0.32,2.37
+179,Game Title 179,XOne,2012,Racing,Sega,0.23,0.32,0.17,0.12,0.84
+180,Game Title 180,Switch,2017,Simulation,Sega,1.27,0.58,0.05,0.07,1.97
+181,Game Title 181,PS4,2010,Racing,Ubisoft,1.38,0.31,0.4,0.02,2.11
+182,Game Title 182,X360,2019,Platform,Nintendo,0.65,0.02,0.21,0.09,0.97
+183,Game Title 183,X360,2020,Action,Ubisoft,0.3,0.75,0.43,0.05,1.53
+184,Game Title 184,3DS,2022,Sports,Ubisoft,0.62,0.65,0.14,0.17,1.58
+185,Game Title 185,3DS,2025,Platform,Bethesda,1.75,0.4,0.31,0.27,2.73
+186,Game Title 186,Wii,2013,Action,Activision,0.65,0.62,0.12,0.26,1.65
+187,Game Title 187,X360,2022,Action,Electronic Arts,0.96,0.53,0.82,0.23,2.54
+188,Game Title 188,3DS,2020,Role-Playing,Take-Two,0.12,0.59,0.28,0.34,1.33
+189,Game Title 189,Wii,2019,Misc,Take-Two,1.1,0.33,0.2,0.0,1.63
+190,Game Title 190,Switch,2016,Action,Nintendo,0.0,0.23,0.15,0.06,0.44
+191,Game Title 191,PC,2024,Simulation,Ubisoft,0.95,0.56,0.12,0.16,1.79
+192,Game Title 192,PS4,2014,Platform,Take-Two,1.57,0.03,0.21,0.2,2.01
+193,Game Title 193,PS3,2016,Racing,Sony,0.33,1.2,0.2,0.08,1.81
+194,Game Title 194,Switch,2024,Misc,Ubisoft,0.73,0.43,0.21,0.27,1.64
+195,Game Title 195,PS4,2016,Action,Bethesda,0.7,0.98,0.33,0.4,2.41
+196,Game Title 196,XOne,2017,Platform,Take-Two,1.26,0.43,0.49,0.23,2.41
+197,Game Title 197,X360,2016,Sports,Nintendo,0.67,0.91,0.14,0.11,1.83
+198,Game Title 198,XOne,2010,Simulation,Activision,0.16,0.42,0.33,0.32,1.23
+199,Game Title 199,X360,2025,Sports,Sega,1.19,1.01,0.19,0.17,2.56
+200,Game Title 200,PS3,2012,Misc,Electronic Arts,0.03,0.61,0.56,0.13,1.33
+201,Game Title 201,Switch,2025,Role-Playing,Take-Two,1.39,0.15,0.09,0.48,2.11
+202,Game Title 202,3DS,2017,Simulation,Sony,1.05,0.87,0.56,0.13,2.61
+203,Game Title 203,3DS,2022,Sports,Bethesda,0.23,0.69,0.39,0.01,1.32
+204,Game Title 204,X360,2024,Shooter,Sega,2.06,0.42,0.29,0.14,2.91
+205,Game Title 205,PS3,2020,Misc,Activision,0.04,0.11,0.03,0.07,0.25
+206,Game Title 206,PC,2021,Racing,Sega,0.26,0.45,0.02,0.11,0.84
+207,Game Title 207,PS3,2025,Role-Playing,Ubisoft,0.15,0.59,0.38,0.29,1.41
+208,Game Title 208,Switch,2025,Platform,Sega,0.03,0.91,0.59,0.09,1.62
+209,Game Title 209,PS3,2018,Simulation,Nintendo,1.35,0.13,0.64,0.09,2.21
+210,Game Title 210,Wii,2014,Misc,Bethesda,0.34,0.29,0.07,0.1,0.8
+211,Game Title 211,3DS,2018,Action,Sega,0.62,0.86,0.08,0.21,1.77
+212,Game Title 212,XOne,2016,Action,Sega,0.32,0.04,0.05,0.17,0.58
+213,Game Title 213,Switch,2018,Role-Playing,Ubisoft,0.76,1.01,0.21,0.18,2.16
+214,Game Title 214,X360,2022,Racing,Activision,0.81,0.38,0.17,0.17,1.53
+215,Game Title 215,PC,2013,Sports,Ubisoft,0.39,1.08,0.01,0.11,1.59
+216,Game Title 216,PS3,2020,Racing,Bethesda,0.35,0.2,0.32,0.02,0.89
+217,Game Title 217,Switch,2011,Sports,Activision,0.21,0.23,0.35,0.26,1.05
+218,Game Title 218,XOne,2022,Simulation,Activision,0.17,0.4,0.05,0.11,0.73
+219,Game Title 219,3DS,2019,Misc,Electronic Arts,1.21,0.44,0.14,0.03,1.82
+220,Game Title 220,Wii,2013,Shooter,Activision,1.03,0.53,0.11,0.15,1.82
+221,Game Title 221,X360,2018,Role-Playing,Bethesda,0.48,0.63,0.11,0.23,1.45
+222,Game Title 222,PS4,2015,Sports,Sega,0.23,0.57,0.25,0.1,1.15
+223,Game Title 223,XOne,2022,Racing,Ubisoft,1.39,1.5,0.26,0.25,3.4
+224,Game Title 224,3DS,2014,Simulation,Ubisoft,0.29,0.22,0.44,0.11,1.06
+225,Game Title 225,Switch,2010,Action,Nintendo,0.28,0.43,0.07,0.29,1.07
+226,Game Title 226,Switch,2021,Sports,Bethesda,0.72,0.87,0.06,0.06,1.71
+227,Game Title 227,Switch,2015,Action,Ubisoft,0.41,0.44,0.08,0.09,1.02
+228,Game Title 228,3DS,2011,Platform,Sony,0.48,0.4,0.42,0.25,1.55
+229,Game Title 229,PS3,2012,Platform,Sony,0.18,0.72,0.03,0.01,0.94
+230,Game Title 230,Switch,2022,Role-Playing,Sony,0.88,0.32,0.41,0.2,1.81
+231,Game Title 231,PS4,2012,Shooter,Sega,1.16,0.02,0.03,0.06,1.27
+232,Game Title 232,Switch,2010,Misc,Take-Two,1.05,0.61,0.27,0.25,2.18
+233,Game Title 233,PS3,2018,Sports,Bethesda,0.44,0.36,0.18,0.3,1.28
+234,Game Title 234,3DS,2018,Simulation,Electronic Arts,0.97,0.52,0.1,0.12,1.71
+235,Game Title 235,PS3,2015,Action,Electronic Arts,0.04,0.5,0.37,0.14,1.05
+236,Game Title 236,Wii,2010,Platform,Nintendo,0.82,0.19,0.12,0.04,1.17
+237,Game Title 237,PC,2025,Racing,Sony,0.52,0.63,0.13,0.24,1.52
+238,Game Title 238,PS4,2010,Action,Activision,0.1,0.84,0.37,0.17,1.48
+239,Game Title 239,X360,2014,Misc,Take-Two,0.31,0.02,0.24,0.05,0.62
+240,Game Title 240,PC,2016,Role-Playing,Ubisoft,0.43,0.33,0.12,0.05,0.93
+241,Game Title 241,PS4,2021,Platform,Take-Two,0.35,0.76,0.11,0.19,1.41
+242,Game Title 242,Switch,2022,Role-Playing,Nintendo,1.19,0.68,0.54,0.19,2.6
+243,Game Title 243,3DS,2018,Sports,Sega,0.02,0.12,0.4,0.28,0.82
+244,Game Title 244,XOne,2020,Action,Sony,0.04,0.03,0.2,0.15,0.42
+245,Game Title 245,PC,2012,Role-Playing,Take-Two,0.04,0.68,0.15,0.25,1.12
+246,Game Title 246,PC,2023,Platform,Sega,0.28,0.16,0.27,0.37,1.08
+247,Game Title 247,X360,2012,Platform,Electronic Arts,0.13,0.33,0.23,0.01,0.7
+248,Game Title 248,Wii,2012,Action,Nintendo,1.09,0.02,0.34,0.02,1.47
+249,Game Title 249,PS3,2023,Action,Sega,1.77,0.47,0.22,0.21,2.67
+250,Game Title 250,Switch,2022,Action,Sony,0.1,0.41,0.15,0.37,1.03
+251,Game Title 251,Switch,2024,Simulation,Take-Two,0.07,0.25,0.02,0.25,0.59
+252,Game Title 252,PS4,2022,Misc,Activision,0.56,0.54,0.2,0.04,1.34
+253,Game Title 253,Wii,2024,Shooter,Activision,0.11,0.03,0.25,0.16,0.55
+254,Game Title 254,Switch,2024,Sports,Activision,0.69,0.75,0.07,0.38,1.89
+255,Game Title 255,3DS,2023,Role-Playing,Bethesda,0.74,0.34,0.4,0.22,1.7
+256,Game Title 256,XOne,2012,Action,Ubisoft,0.74,0.7,0.19,0.15,1.78
+257,Game Title 257,Wii,2021,Simulation,Take-Two,0.88,0.77,0.61,0.24,2.5
+258,Game Title 258,PS3,2022,Platform,Sega,0.45,0.59,0.17,0.12,1.33
+259,Game Title 259,XOne,2014,Sports,Sony,1.47,0.07,0.34,0.63,2.51
+260,Game Title 260,Wii,2024,Sports,Bethesda,0.26,0.36,0.04,0.32,0.98
+261,Game Title 261,XOne,2011,Action,Activision,1.22,0.84,0.04,0.16,2.26
+262,Game Title 262,PS3,2023,Simulation,Electronic Arts,0.48,0.76,0.19,0.07,1.5
+263,Game Title 263,PS4,2016,Platform,Nintendo,0.07,0.44,0.25,0.17,0.93
+264,Game Title 264,Wii,2014,Platform,Activision,1.05,0.68,0.34,0.17,2.24
+265,Game Title 265,Wii,2025,Shooter,Activision,0.35,0.01,0.1,0.14,0.6
+266,Game Title 266,3DS,2021,Shooter,Electronic Arts,0.31,0.08,0.09,0.23,0.71
+267,Game Title 267,PC,2022,Platform,Ubisoft,1.37,0.26,0.17,0.12,1.92
+268,Game Title 268,PS3,2021,Simulation,Activision,0.67,0.95,0.2,0.15,1.97
+269,Game Title 269,PS3,2011,Racing,Bethesda,1.26,0.02,0.1,0.12,1.5
+270,Game Title 270,PC,2015,Racing,Activision,0.66,0.68,0.14,0.04,1.52
+271,Game Title 271,XOne,2015,Sports,Sony,0.44,0.07,0.09,0.07,0.67
+272,Game Title 272,Switch,2021,Role-Playing,Bethesda,0.93,0.2,0.31,0.11,1.55
+273,Game Title 273,X360,2017,Simulation,Ubisoft,0.41,0.68,0.3,0.02,1.41
+274,Game Title 274,X360,2018,Role-Playing,Ubisoft,0.06,0.78,0.19,0.18,1.21
+275,Game Title 275,PS3,2021,Action,Sega,0.99,0.22,0.09,0.06,1.36
+276,Game Title 276,3DS,2021,Simulation,Ubisoft,0.72,0.1,0.1,0.34,1.26
+277,Game Title 277,X360,2010,Platform,Sega,1.01,0.02,0.1,0.05,1.18
+278,Game Title 278,3DS,2017,Simulation,Nintendo,0.2,0.22,0.26,0.46,1.14
+279,Game Title 279,3DS,2012,Racing,Nintendo,0.65,0.73,0.4,0.13,1.91
+280,Game Title 280,PC,2010,Sports,Take-Two,0.71,0.88,0.48,0.28,2.35
+281,Game Title 281,PC,2012,Action,Ubisoft,0.0,0.42,0.38,0.02,0.82
+282,Game Title 282,Switch,2014,Platform,Electronic Arts,0.31,0.26,0.43,0.1,1.1
+283,Game Title 283,Switch,2014,Role-Playing,Activision,0.76,1.48,0.53,0.58,3.35
+284,Game Title 284,PS3,2020,Misc,Bethesda,1.43,0.36,0.05,0.21,2.05
+285,Game Title 285,PS4,2023,Simulation,Take-Two,0.35,0.32,0.21,0.2,1.08
+286,Game Title 286,PS4,2020,Action,Take-Two,0.79,0.51,0.32,0.13,1.75
+287,Game Title 287,PC,2017,Sports,Activision,0.25,1.18,0.09,0.1,1.62
+288,Game Title 288,Wii,2010,Platform,Electronic Arts,0.01,0.5,0.28,0.13,0.92
+289,Game Title 289,3DS,2011,Role-Playing,Nintendo,0.2,0.0,0.47,0.08,0.75
+290,Game Title 290,Switch,2022,Action,Bethesda,0.89,0.99,0.0,0.19,2.07
+291,Game Title 291,PC,2021,Action,Nintendo,1.03,0.19,0.32,0.17,1.71
+292,Game Title 292,3DS,2017,Shooter,Electronic Arts,0.77,0.09,0.04,0.24,1.14
+293,Game Title 293,Wii,2012,Shooter,Sega,0.22,0.15,0.04,0.29,0.7
+294,Game Title 294,Wii,2017,Platform,Ubisoft,0.6,0.66,0.11,0.03,1.4
+295,Game Title 295,X360,2010,Platform,Bethesda,1.16,0.69,0.04,0.4,2.29
+296,Game Title 296,PS4,2013,Simulation,Nintendo,0.8,1.07,0.11,0.2,2.18
+297,Game Title 297,Switch,2018,Misc,Sega,0.7,0.58,0.17,0.1,1.55
+298,Game Title 298,X360,2019,Shooter,Bethesda,0.19,0.5,0.25,0.31,1.25
+299,Game Title 299,XOne,2012,Misc,Bethesda,0.29,0.45,0.18,0.35,1.27
+300,Game Title 300,3DS,2014,Misc,Sega,0.47,0.72,0.59,0.24,2.02
+301,Game Title 301,PC,2011,Action,Activision,0.45,0.02,0.36,0.06,0.89
+302,Game Title 302,3DS,2012,Racing,Bethesda,1.37,1.04,0.09,0.07,2.57
+303,Game Title 303,XOne,2019,Racing,Sony,0.48,0.66,0.27,0.13,1.54
+304,Game Title 304,X360,2017,Shooter,Sega,1.36,0.05,0.34,0.02,1.77
+305,Game Title 305,PC,2012,Platform,Sony,1.3,1.23,0.21,0.19,2.93
+306,Game Title 306,Wii,2020,Misc,Activision,0.34,0.43,0.17,0.08,1.02
+307,Game Title 307,PS3,2021,Shooter,Ubisoft,0.2,0.4,0.02,0.12,0.74
+308,Game Title 308,X360,2025,Role-Playing,Take-Two,0.09,0.59,0.36,0.08,1.12
+309,Game Title 309,PS4,2022,Simulation,Nintendo,1.2,0.56,0.17,0.17,2.1
+310,Game Title 310,Wii,2020,Role-Playing,Ubisoft,0.03,0.73,0.2,0.06,1.02
+311,Game Title 311,Switch,2017,Simulation,Activision,0.55,0.74,0.02,0.07,1.38
+312,Game Title 312,3DS,2013,Shooter,Ubisoft,0.86,0.68,0.16,0.02,1.72
+313,Game Title 313,PS4,2019,Platform,Electronic Arts,0.91,0.12,0.23,0.31,1.57
+314,Game Title 314,XOne,2019,Misc,Take-Two,0.89,0.21,0.2,0.01,1.31
+315,Game Title 315,PS4,2024,Misc,Ubisoft,0.13,0.49,0.18,0.22,1.02
+316,Game Title 316,PS3,2013,Simulation,Sony,0.91,1.0,0.01,0.17,2.09
+317,Game Title 317,X360,2025,Role-Playing,Sony,0.18,0.33,0.36,0.34,1.21
+318,Game Title 318,PC,2019,Misc,Take-Two,1.28,0.05,0.13,0.02,1.48
+319,Game Title 319,Switch,2025,Action,Sega,0.42,0.19,0.23,0.14,0.98
+320,Game Title 320,3DS,2012,Racing,Ubisoft,0.45,0.76,0.46,0.19,1.86
+321,Game Title 321,XOne,2016,Role-Playing,Activision,0.35,0.33,0.27,0.16,1.11
+322,Game Title 322,PS3,2017,Simulation,Sony,0.73,0.0,0.09,0.11,0.93
+323,Game Title 323,PS3,2018,Action,Bethesda,0.53,0.43,0.36,0.08,1.4
+324,Game Title 324,XOne,2017,Shooter,Bethesda,0.51,0.03,0.19,0.17,0.9
+325,Game Title 325,XOne,2023,Action,Electronic Arts,0.19,0.56,0.06,0.1,0.91
+326,Game Title 326,3DS,2012,Simulation,Bethesda,1.19,0.21,0.24,0.02,1.66
+327,Game Title 327,PC,2019,Platform,Ubisoft,1.33,0.47,0.11,0.13,2.04
+328,Game Title 328,PS4,2025,Racing,Ubisoft,0.26,0.53,0.06,0.08,0.93
+329,Game Title 329,PS4,2024,Simulation,Bethesda,1.29,0.31,0.15,0.02,1.77
+330,Game Title 330,3DS,2015,Misc,Activision,1.56,0.2,0.09,0.3,2.15
+331,Game Title 331,PS4,2014,Platform,Ubisoft,0.94,0.73,0.27,0.31,2.25
+332,Game Title 332,PS3,2023,Racing,Activision,0.12,0.1,0.11,0.34,0.67
+333,Game Title 333,PS4,2025,Sports,Electronic Arts,0.45,0.29,0.29,0.16,1.19
+334,Game Title 334,Switch,2019,Sports,Ubisoft,0.85,0.0,0.03,0.23,1.11
+335,Game Title 335,Switch,2016,Sports,Nintendo,0.81,0.12,0.53,0.3,1.76
+336,Game Title 336,3DS,2012,Action,Sony,0.61,0.18,0.14,0.19,1.12
+337,Game Title 337,3DS,2013,Simulation,Electronic Arts,1.53,0.54,0.25,0.06,2.38
+338,Game Title 338,X360,2014,Racing,Activision,0.44,0.54,0.27,0.22,1.47
+339,Game Title 339,PS3,2011,Role-Playing,Bethesda,0.84,0.22,0.35,0.08,1.49
+340,Game Title 340,3DS,2025,Racing,Nintendo,0.34,0.41,0.16,0.2,1.11
+341,Game Title 341,3DS,2011,Misc,Sega,0.95,0.04,0.03,0.09,1.11
+342,Game Title 342,X360,2020,Platform,Ubisoft,0.16,0.23,0.1,0.28,0.77
+343,Game Title 343,XOne,2011,Role-Playing,Nintendo,0.4,0.11,0.15,0.06,0.72
+344,Game Title 344,PC,2016,Misc,Sony,0.46,0.11,0.35,0.2,1.12
+345,Game Title 345,3DS,2016,Misc,Nintendo,0.05,0.04,0.24,0.03,0.36
+346,Game Title 346,XOne,2022,Platform,Nintendo,0.83,0.76,0.39,0.05,2.03
+347,Game Title 347,XOne,2015,Shooter,Ubisoft,0.13,0.34,0.12,0.16,0.75
+348,Game Title 348,PS3,2022,Misc,Sega,0.59,0.72,0.12,0.08,1.51
+349,Game Title 349,PS3,2010,Action,Activision,0.85,0.3,0.09,0.11,1.35
+350,Game Title 350,X360,2015,Misc,Electronic Arts,0.15,0.46,0.19,0.16,0.96
+351,Game Title 351,PS4,2010,Racing,Take-Two,0.5,0.98,0.21,0.07,1.76
+352,Game Title 352,Switch,2021,Simulation,Take-Two,0.23,0.82,0.16,0.16,1.37
+353,Game Title 353,Wii,2020,Sports,Take-Two,1.02,0.42,0.41,0.05,1.9
+354,Game Title 354,Wii,2025,Misc,Sony,0.4,0.58,0.39,0.17,1.54
+355,Game Title 355,X360,2017,Sports,Bethesda,0.37,0.38,0.02,0.06,0.83
+356,Game Title 356,PS3,2012,Action,Take-Two,0.88,0.43,0.35,0.01,1.67
+357,Game Title 357,XOne,2022,Platform,Activision,0.82,0.65,0.11,0.27,1.85
+358,Game Title 358,3DS,2017,Racing,Bethesda,1.37,0.42,0.12,0.29,2.2
+359,Game Title 359,PS3,2021,Simulation,Ubisoft,0.67,0.47,0.41,0.04,1.59
+360,Game Title 360,PS3,2016,Racing,Sony,0.07,0.09,0.42,0.13,0.71
+361,Game Title 361,3DS,2018,Shooter,Take-Two,0.57,0.3,0.33,0.28,1.48
+362,Game Title 362,3DS,2014,Action,Nintendo,1.25,0.08,0.35,0.14,1.82
+363,Game Title 363,Switch,2022,Action,Electronic Arts,0.32,0.07,0.3,0.14,0.83
+364,Game Title 364,PC,2013,Simulation,Nintendo,0.72,0.94,0.02,0.03,1.71
+365,Game Title 365,3DS,2017,Sports,Sony,1.36,0.32,0.55,0.29,2.52
+366,Game Title 366,Switch,2013,Shooter,Nintendo,0.24,0.13,0.24,0.17,0.78
+367,Game Title 367,XOne,2012,Role-Playing,Sony,0.62,0.97,0.38,0.3,2.27
+368,Game Title 368,X360,2018,Misc,Bethesda,0.36,0.97,0.91,0.06,2.3
+369,Game Title 369,XOne,2017,Action,Electronic Arts,0.54,0.43,0.44,0.19,1.6
+370,Game Title 370,PS3,2010,Sports,Take-Two,0.25,0.73,0.08,0.21,1.27
+371,Game Title 371,Switch,2013,Sports,Sony,0.42,0.11,0.21,0.12,0.86
+372,Game Title 372,Switch,2016,Simulation,Ubisoft,0.06,0.26,0.02,0.03,0.37
+373,Game Title 373,PS3,2025,Role-Playing,Sega,0.98,1.11,0.02,0.03,2.14
+374,Game Title 374,Switch,2018,Misc,Sega,0.39,0.47,0.23,0.01,1.1
+375,Game Title 375,3DS,2023,Platform,Nintendo,0.57,0.05,0.12,0.25,0.99
+376,Game Title 376,XOne,2025,Racing,Sony,0.04,0.75,0.23,0.23,1.25
+377,Game Title 377,3DS,2013,Racing,Electronic Arts,1.03,0.03,0.62,0.34,2.02
+378,Game Title 378,X360,2014,Action,Sega,0.69,0.43,0.45,0.03,1.6
+379,Game Title 379,PS3,2011,Racing,Activision,0.8,0.33,0.37,0.31,1.81
+380,Game Title 380,PS3,2014,Platform,Nintendo,0.37,0.38,0.19,0.08,1.02
+381,Game Title 381,XOne,2024,Sports,Nintendo,0.32,0.6,0.23,0.35,1.5
+382,Game Title 382,3DS,2012,Simulation,Bethesda,0.12,0.12,0.25,0.24,0.73
+383,Game Title 383,Switch,2014,Misc,Nintendo,0.36,0.79,0.71,0.22,2.08
+384,Game Title 384,PC,2017,Shooter,Activision,0.67,0.67,0.27,0.21,1.82
+385,Game Title 385,Wii,2013,Platform,Sega,0.53,0.99,0.29,0.27,2.08
+386,Game Title 386,Wii,2020,Misc,Ubisoft,0.34,0.16,0.17,0.11,0.78
+387,Game Title 387,PS3,2025,Sports,Take-Two,0.6,0.96,0.26,0.11,1.93
+388,Game Title 388,XOne,2021,Action,Ubisoft,0.6,0.12,0.02,0.02,0.76
+389,Game Title 389,XOne,2016,Shooter,Activision,1.52,0.17,0.08,0.09,1.86
+390,Game Title 390,PC,2019,Shooter,Ubisoft,0.09,0.41,0.5,0.09,1.09
+391,Game Title 391,Switch,2020,Platform,Nintendo,0.87,0.22,0.51,0.04,1.64
+392,Game Title 392,3DS,2025,Role-Playing,Sega,0.65,0.44,0.39,0.25,1.73
+393,Game Title 393,PS3,2017,Shooter,Take-Two,0.25,0.22,0.16,0.18,0.81
+394,Game Title 394,PS3,2010,Shooter,Sony,0.38,1.0,0.55,0.05,1.98
+395,Game Title 395,XOne,2017,Racing,Bethesda,1.12,1.39,0.02,0.28,2.81
+396,Game Title 396,Switch,2018,Simulation,Sega,0.08,1.47,0.34,0.24,2.13
+397,Game Title 397,PS3,2021,Shooter,Electronic Arts,0.23,0.69,0.06,0.05,1.03
+398,Game Title 398,PC,2014,Shooter,Sony,0.32,0.52,0.15,0.07,1.06
+399,Game Title 399,Wii,2020,Misc,Activision,0.05,0.71,0.3,0.01,1.07
+400,Game Title 400,PS4,2014,Action,Ubisoft,0.5,0.18,0.18,0.41,1.27
+401,Game Title 401,XOne,2013,Simulation,Electronic Arts,0.13,0.05,0.26,0.23,0.67
+402,Game Title 402,PS3,2018,Racing,Ubisoft,0.1,0.14,0.35,0.03,0.62
+403,Game Title 403,Switch,2021,Shooter,Nintendo,0.55,0.26,0.55,0.38,1.74
+404,Game Title 404,3DS,2016,Role-Playing,Electronic Arts,1.33,0.42,0.1,0.01,1.86
+405,Game Title 405,XOne,2017,Racing,Bethesda,0.4,0.08,0.06,0.11,0.65
+406,Game Title 406,3DS,2020,Sports,Bethesda,1.12,0.12,0.18,0.12,1.54
+407,Game Title 407,X360,2018,Shooter,Ubisoft,0.97,0.51,0.39,0.05,1.92
+408,Game Title 408,3DS,2019,Sports,Nintendo,0.99,1.25,0.14,0.01,2.39
+409,Game Title 409,PS3,2015,Role-Playing,Sega,0.18,0.01,0.49,0.21,0.89
+410,Game Title 410,XOne,2023,Racing,Activision,0.18,0.35,0.8,0.1,1.43
+411,Game Title 411,Wii,2015,Racing,Ubisoft,1.38,0.1,0.04,0.04,1.56
+412,Game Title 412,Switch,2011,Simulation,Ubisoft,0.21,0.83,0.03,0.09,1.16
+413,Game Title 413,PC,2017,Action,Electronic Arts,0.81,0.48,0.08,0.01,1.38
+414,Game Title 414,X360,2022,Platform,Bethesda,0.47,0.19,0.37,0.15,1.18
+415,Game Title 415,PC,2016,Role-Playing,Sega,0.52,0.27,0.41,0.2,1.4
+416,Game Title 416,PS3,2020,Shooter,Nintendo,0.53,0.52,0.26,0.22,1.53
+417,Game Title 417,XOne,2023,Misc,Sony,0.51,0.1,0.22,0.24,1.07
+418,Game Title 418,XOne,2015,Action,Ubisoft,1.19,0.52,0.16,0.42,2.29
+419,Game Title 419,PS3,2017,Sports,Activision,0.23,0.4,0.29,0.24,1.16
+420,Game Title 420,Switch,2012,Misc,Electronic Arts,1.12,0.02,0.1,0.09,1.33
+421,Game Title 421,Wii,2019,Shooter,Take-Two,0.84,0.14,0.18,0.03,1.19
+422,Game Title 422,PS4,2017,Misc,Sony,0.93,0.22,0.21,0.18,1.54
+423,Game Title 423,Wii,2012,Sports,Sega,0.43,0.17,0.28,0.17,1.05
+424,Game Title 424,PS3,2015,Shooter,Activision,0.59,0.29,0.2,0.24,1.32
+425,Game Title 425,XOne,2024,Platform,Bethesda,0.36,0.62,0.19,0.23,1.4
+426,Game Title 426,X360,2023,Simulation,Activision,1.43,0.59,0.48,0.33,2.83
+427,Game Title 427,PS4,2013,Platform,Bethesda,0.44,0.13,0.24,0.15,0.96
+428,Game Title 428,Wii,2023,Role-Playing,Activision,0.51,0.2,0.24,0.07,1.02
+429,Game Title 429,3DS,2019,Misc,Activision,0.44,0.29,0.37,0.2,1.3
+430,Game Title 430,Wii,2010,Role-Playing,Activision,1.29,0.2,0.32,0.12,1.93
+431,Game Title 431,PS3,2020,Role-Playing,Electronic Arts,1.59,0.17,0.29,0.0,2.05
+432,Game Title 432,3DS,2025,Shooter,Sony,0.52,0.38,0.17,0.23,1.3
+433,Game Title 433,PC,2025,Action,Sega,0.62,0.25,0.12,0.27,1.26
+434,Game Title 434,XOne,2021,Sports,Electronic Arts,0.6,0.12,0.03,0.1,0.85
+435,Game Title 435,XOne,2011,Shooter,Electronic Arts,0.25,0.75,0.06,0.1,1.16
+436,Game Title 436,Wii,2015,Platform,Take-Two,0.24,0.32,0.37,0.15,1.08
+437,Game Title 437,Switch,2016,Shooter,Electronic Arts,0.07,0.61,0.33,0.14,1.15
+438,Game Title 438,3DS,2011,Shooter,Activision,0.45,0.38,0.09,0.32,1.24
+439,Game Title 439,PC,2017,Action,Bethesda,0.99,0.29,0.21,0.16,1.65
+440,Game Title 440,Wii,2020,Misc,Electronic Arts,1.7,1.02,0.06,0.02,2.8
+441,Game Title 441,PC,2018,Role-Playing,Nintendo,1.11,0.91,0.01,0.01,2.04
+442,Game Title 442,PS4,2010,Action,Sony,0.85,0.04,0.23,0.14,1.26
+443,Game Title 443,Switch,2011,Simulation,Activision,0.1,0.7,0.34,0.22,1.36
+444,Game Title 444,3DS,2020,Platform,Electronic Arts,0.22,0.63,0.34,0.15,1.34
+445,Game Title 445,3DS,2019,Action,Ubisoft,0.14,0.29,0.23,0.06,0.72
+446,Game Title 446,PS3,2010,Misc,Activision,0.33,0.05,0.12,0.1,0.6
+447,Game Title 447,Switch,2014,Platform,Activision,0.98,0.84,0.2,0.26,2.28
+448,Game Title 448,Switch,2014,Action,Ubisoft,0.18,0.26,0.22,0.16,0.82
+449,Game Title 449,XOne,2010,Sports,Ubisoft,0.79,0.57,0.32,0.1,1.78
+450,Game Title 450,PS4,2010,Racing,Bethesda,0.51,0.91,0.27,0.08,1.77
+451,Game Title 451,Wii,2017,Role-Playing,Sony,0.56,1.03,0.27,0.05,1.91
+452,Game Title 452,Switch,2011,Misc,Take-Two,1.29,0.09,0.24,0.33,1.95
+453,Game Title 453,PC,2011,Misc,Sony,0.83,0.51,0.28,0.01,1.63
+454,Game Title 454,3DS,2025,Sports,Take-Two,1.01,0.2,0.35,0.21,1.77
+455,Game Title 455,PC,2023,Racing,Ubisoft,0.45,0.47,0.26,0.07,1.25
+456,Game Title 456,X360,2015,Action,Ubisoft,2.03,0.63,0.08,0.24,2.98
+457,Game Title 457,XOne,2017,Racing,Take-Two,0.38,0.2,0.35,0.06,0.99
+458,Game Title 458,PS3,2021,Misc,Sega,1.12,0.23,0.19,0.27,1.81
+459,Game Title 459,3DS,2021,Misc,Activision,1.22,1.04,0.73,0.28,3.27
+460,Game Title 460,X360,2018,Simulation,Sony,0.33,0.1,0.18,0.18,0.79
+461,Game Title 461,X360,2016,Sports,Ubisoft,1.19,0.23,0.09,0.36,1.87
+462,Game Title 462,XOne,2010,Role-Playing,Ubisoft,0.45,0.01,0.04,0.08,0.58
+463,Game Title 463,PS4,2025,Racing,Bethesda,0.37,0.17,0.25,0.09,0.88
+464,Game Title 464,X360,2019,Shooter,Take-Two,0.86,0.45,0.14,0.04,1.49
+465,Game Title 465,PS4,2019,Racing,Electronic Arts,1.37,0.69,0.36,0.09,2.51
+466,Game Title 466,PS4,2020,Simulation,Sega,0.27,0.78,0.35,0.43,1.83
+467,Game Title 467,PS4,2018,Misc,Take-Two,0.75,0.16,0.12,0.17,1.2
+468,Game Title 468,PC,2012,Role-Playing,Activision,0.32,0.02,0.32,0.36,1.02
+469,Game Title 469,PS4,2025,Platform,Ubisoft,0.23,0.15,0.08,0.12,0.58
+470,Game Title 470,PS3,2022,Action,Sega,1.26,0.07,0.38,0.4,2.11
+471,Game Title 471,Wii,2022,Role-Playing,Electronic Arts,0.61,0.64,0.16,0.22,1.63
+472,Game Title 472,Switch,2016,Shooter,Sega,0.75,0.19,0.2,0.13,1.27
+473,Game Title 473,Switch,2025,Platform,Take-Two,0.55,1.0,0.05,0.01,1.61
+474,Game Title 474,PC,2019,Simulation,Electronic Arts,0.2,0.19,0.09,0.21,0.69
+475,Game Title 475,Switch,2013,Role-Playing,Nintendo,1.24,0.88,0.12,0.13,2.37
+476,Game Title 476,3DS,2013,Sports,Electronic Arts,1.42,0.93,0.14,0.15,2.64
+477,Game Title 477,PS3,2011,Platform,Sega,0.28,0.47,0.33,0.09,1.17
+478,Game Title 478,XOne,2024,Racing,Activision,0.6,0.07,0.16,0.17,1.0
+479,Game Title 479,XOne,2022,Racing,Nintendo,1.03,0.16,0.66,0.14,1.99
+480,Game Title 480,PC,2025,Misc,Sony,0.48,0.97,0.37,0.08,1.9
+481,Game Title 481,XOne,2010,Role-Playing,Activision,0.45,0.22,0.07,0.14,0.88
+482,Game Title 482,PS4,2014,Role-Playing,Take-Two,0.75,0.92,0.45,0.26,2.38
+483,Game Title 483,3DS,2019,Role-Playing,Activision,0.34,0.14,0.13,0.19,0.8
+484,Game Title 484,XOne,2017,Action,Nintendo,0.44,0.67,0.41,0.17,1.69
+485,Game Title 485,X360,2018,Platform,Take-Two,0.76,0.43,0.34,0.14,1.67
+486,Game Title 486,PS3,2021,Simulation,Activision,0.42,0.44,0.12,0.1,1.08
+487,Game Title 487,PC,2021,Simulation,Ubisoft,0.23,0.64,0.28,0.22,1.37
+488,Game Title 488,X360,2014,Platform,Nintendo,0.15,0.62,0.01,0.28,1.06
+489,Game Title 489,Wii,2011,Simulation,Activision,0.05,0.18,0.02,0.1,0.35
+490,Game Title 490,PS4,2014,Platform,Activision,0.11,0.63,0.33,0.02,1.09
+491,Game Title 491,PS4,2011,Platform,Sony,2.06,0.07,0.21,0.17,2.51
+492,Game Title 492,XOne,2020,Action,Nintendo,0.33,0.04,0.2,0.03,0.6
+493,Game Title 493,3DS,2023,Role-Playing,Bethesda,0.02,0.16,0.4,0.18,0.76
+494,Game Title 494,PS3,2022,Role-Playing,Sega,0.57,0.59,0.08,0.19,1.43
+495,Game Title 495,X360,2022,Platform,Sony,0.16,0.66,0.53,0.06,1.41
+496,Game Title 496,PS3,2025,Role-Playing,Sony,1.21,0.09,0.4,0.12,1.82
+497,Game Title 497,X360,2024,Simulation,Sega,0.52,0.11,0.29,0.3,1.22
+498,Game Title 498,PS4,2013,Shooter,Nintendo,0.57,0.11,0.4,0.24,1.32
+499,Game Title 499,XOne,2017,Sports,Take-Two,0.52,0.58,0.22,0.14,1.46
+500,Game Title 500,PS4,2020,Platform,Sony,0.49,0.02,0.22,0.34,1.07
+501,Game Title 501,XOne,2010,Misc,Take-Two,0.28,0.96,0.3,0.19,1.73
+502,Game Title 502,Wii,2025,Simulation,Electronic Arts,0.33,0.46,0.03,0.35,1.17
+503,Game Title 503,Wii,2012,Misc,Sony,0.52,0.27,0.07,0.02,0.88
+504,Game Title 504,Wii,2016,Platform,Sega,0.82,0.26,0.28,0.28,1.64
+505,Game Title 505,PS3,2023,Action,Activision,0.8,0.13,0.2,0.06,1.19
+506,Game Title 506,XOne,2010,Misc,Ubisoft,0.92,0.48,0.43,0.28,2.11
+507,Game Title 507,Switch,2015,Platform,Nintendo,0.85,0.59,0.11,0.22,1.77
+508,Game Title 508,3DS,2019,Platform,Sega,0.65,0.4,0.47,0.09,1.61
+509,Game Title 509,3DS,2010,Racing,Bethesda,0.51,0.21,0.01,0.22,0.95
+510,Game Title 510,Switch,2021,Simulation,Electronic Arts,0.76,0.11,0.24,0.21,1.32
+511,Game Title 511,XOne,2018,Role-Playing,Sony,1.42,0.34,0.12,0.05,1.93
+512,Game Title 512,PS3,2025,Shooter,Electronic Arts,0.31,0.4,0.15,0.23,1.09
+513,Game Title 513,XOne,2014,Role-Playing,Activision,1.41,0.38,0.07,0.43,2.29
+514,Game Title 514,PS4,2023,Shooter,Ubisoft,0.18,1.03,0.28,0.18,1.67
+515,Game Title 515,PS4,2021,Action,Bethesda,0.31,0.08,0.05,0.14,0.58
+516,Game Title 516,PS4,2022,Role-Playing,Activision,0.99,0.47,0.2,0.03,1.69
+517,Game Title 517,XOne,2018,Shooter,Nintendo,1.15,0.43,0.2,0.13,1.91
+518,Game Title 518,Switch,2015,Shooter,Take-Two,0.6,0.17,0.05,0.08,0.9
+519,Game Title 519,3DS,2022,Action,Bethesda,0.5,0.37,0.38,0.08,1.33
+520,Game Title 520,PS4,2025,Platform,Ubisoft,1.12,0.31,0.0,0.23,1.66
+521,Game Title 521,PS4,2015,Racing,Sony,0.2,0.52,0.23,0.0,0.95
+522,Game Title 522,PS3,2014,Action,Nintendo,1.01,1.32,0.51,0.17,3.01
+523,Game Title 523,Wii,2012,Platform,Activision,0.31,0.21,0.03,0.04,0.59
+524,Game Title 524,Switch,2013,Role-Playing,Sony,0.0,0.54,0.31,0.48,1.33
+525,Game Title 525,XOne,2011,Misc,Sony,0.31,0.94,0.11,0.08,1.44
+526,Game Title 526,X360,2015,Role-Playing,Electronic Arts,1.0,0.21,0.35,0.13,1.69
+527,Game Title 527,PS4,2022,Racing,Ubisoft,0.3,1.43,0.19,0.01,1.93
+528,Game Title 528,XOne,2020,Simulation,Sega,0.23,0.53,0.12,0.06,0.94
+529,Game Title 529,3DS,2013,Simulation,Nintendo,1.28,0.64,0.05,0.11,2.08
+530,Game Title 530,PC,2015,Simulation,Sony,0.81,0.1,0.41,0.3,1.62
+531,Game Title 531,Wii,2010,Platform,Bethesda,0.95,0.87,0.31,0.08,2.21
+532,Game Title 532,3DS,2022,Shooter,Electronic Arts,0.04,0.19,0.08,0.1,0.41
+533,Game Title 533,PS3,2024,Role-Playing,Ubisoft,1.04,0.47,0.24,0.09,1.84
+534,Game Title 534,3DS,2016,Action,Electronic Arts,0.16,0.4,0.25,0.13,0.94
+535,Game Title 535,Switch,2010,Shooter,Ubisoft,0.86,0.33,0.61,0.17,1.97
+536,Game Title 536,PC,2012,Role-Playing,Sony,0.72,0.16,0.1,0.08,1.06
+537,Game Title 537,X360,2017,Action,Sony,1.48,0.09,0.29,0.29,2.15
+538,Game Title 538,Wii,2017,Sports,Sony,0.44,0.94,0.04,0.13,1.55
+539,Game Title 539,Switch,2023,Platform,Nintendo,0.76,0.55,0.03,0.05,1.39
+540,Game Title 540,PS3,2020,Action,Activision,0.21,0.49,0.09,0.01,0.8
+541,Game Title 541,PS4,2023,Racing,Electronic Arts,0.3,0.19,0.21,0.31,1.01
+542,Game Title 542,Wii,2025,Shooter,Electronic Arts,0.11,0.43,0.13,0.24,0.91
+543,Game Title 543,X360,2023,Action,Sega,0.8,0.13,0.03,0.04,1.0
+544,Game Title 544,3DS,2011,Simulation,Nintendo,0.31,0.66,0.15,0.25,1.37
+545,Game Title 545,Switch,2019,Simulation,Nintendo,0.0,0.28,0.02,0.03,0.33
+546,Game Title 546,Switch,2010,Shooter,Sega,0.94,0.78,0.27,0.17,2.16
+547,Game Title 547,XOne,2025,Shooter,Electronic Arts,0.71,0.74,0.23,0.11,1.79
+548,Game Title 548,Wii,2013,Shooter,Sega,0.04,0.03,0.13,0.19,0.39
+549,Game Title 549,Wii,2014,Platform,Bethesda,0.26,0.47,0.31,0.15,1.19
+550,Game Title 550,Wii,2013,Platform,Sega,0.83,0.46,0.19,0.08,1.56
+551,Game Title 551,XOne,2015,Platform,Ubisoft,0.03,0.2,0.56,0.35,1.14
+552,Game Title 552,PC,2015,Role-Playing,Ubisoft,0.36,1.0,0.38,0.25,1.99
+553,Game Title 553,X360,2011,Simulation,Sega,1.34,0.05,0.36,0.06,1.81
+554,Game Title 554,X360,2016,Sports,Sony,0.07,0.16,0.35,0.29,0.87
+555,Game Title 555,X360,2024,Racing,Sony,0.5,0.31,0.11,0.1,1.02
+556,Game Title 556,3DS,2020,Platform,Take-Two,0.62,0.18,0.2,0.07,1.07
+557,Game Title 557,Switch,2022,Action,Take-Two,0.36,0.0,0.34,0.06,0.76
+558,Game Title 558,XOne,2013,Role-Playing,Activision,1.03,1.0,0.14,0.23,2.4
+559,Game Title 559,XOne,2018,Shooter,Ubisoft,0.51,0.62,0.08,0.35,1.56
+560,Game Title 560,XOne,2015,Sports,Bethesda,0.24,0.75,0.08,0.38,1.45
+561,Game Title 561,PS4,2014,Racing,Bethesda,0.96,0.09,0.06,0.03,1.14
+562,Game Title 562,PS3,2012,Simulation,Bethesda,0.65,0.54,0.15,0.02,1.36
+563,Game Title 563,3DS,2011,Shooter,Take-Two,0.29,0.98,0.01,0.11,1.39
+564,Game Title 564,Wii,2017,Misc,Sony,1.08,0.49,0.17,0.04,1.78
+565,Game Title 565,3DS,2021,Role-Playing,Ubisoft,0.08,0.1,0.2,0.01,0.39
+566,Game Title 566,XOne,2023,Platform,Take-Two,0.69,0.68,0.24,0.05,1.66
+567,Game Title 567,XOne,2011,Misc,Nintendo,0.23,0.11,0.04,0.14,0.52
+568,Game Title 568,XOne,2024,Action,Sony,1.88,0.3,0.33,0.02,2.53
+569,Game Title 569,XOne,2013,Racing,Electronic Arts,0.3,0.38,0.22,0.02,0.92
+570,Game Title 570,Switch,2010,Platform,Sega,0.26,0.44,0.45,0.1,1.25
+571,Game Title 571,Wii,2020,Platform,Nintendo,1.76,0.15,0.13,0.29,2.33
+572,Game Title 572,3DS,2010,Role-Playing,Ubisoft,0.99,0.41,0.15,0.06,1.61
+573,Game Title 573,PS4,2014,Shooter,Ubisoft,0.91,1.21,0.3,0.28,2.7
+574,Game Title 574,PS3,2022,Action,Sony,0.15,0.27,0.47,0.09,0.98
+575,Game Title 575,X360,2014,Action,Activision,0.38,0.58,0.25,0.22,1.43
+576,Game Title 576,3DS,2017,Shooter,Activision,1.08,1.0,0.06,0.28,2.42
+577,Game Title 577,Wii,2019,Sports,Sega,0.67,0.13,0.11,0.17,1.08
+578,Game Title 578,Switch,2011,Simulation,Activision,0.47,0.09,0.33,0.13,1.02
+579,Game Title 579,PC,2024,Racing,Sega,0.12,0.36,0.32,0.13,0.93
+580,Game Title 580,XOne,2014,Platform,Nintendo,0.01,0.15,0.3,0.04,0.5
+581,Game Title 581,XOne,2014,Racing,Sega,0.78,1.03,0.02,0.16,1.99
+582,Game Title 582,Switch,2020,Racing,Activision,0.76,0.33,0.18,0.17,1.44
+583,Game Title 583,X360,2010,Misc,Sony,0.07,1.53,0.13,0.23,1.96
+584,Game Title 584,XOne,2016,Racing,Ubisoft,0.24,1.57,0.19,0.02,2.02
+585,Game Title 585,X360,2012,Shooter,Nintendo,0.92,0.03,0.08,0.01,1.04
+586,Game Title 586,PC,2016,Shooter,Activision,0.95,0.71,0.03,0.1,1.79
+587,Game Title 587,PC,2016,Misc,Electronic Arts,0.56,0.49,0.16,0.05,1.26
+588,Game Title 588,3DS,2021,Simulation,Electronic Arts,1.0,1.03,0.11,0.25,2.39
+589,Game Title 589,X360,2022,Action,Electronic Arts,0.77,0.03,0.28,0.27,1.35
+590,Game Title 590,XOne,2010,Shooter,Nintendo,1.03,0.03,0.3,0.18,1.54
+591,Game Title 591,X360,2013,Role-Playing,Ubisoft,0.36,0.54,0.15,0.11,1.16
+592,Game Title 592,PS4,2021,Simulation,Ubisoft,0.59,0.22,0.12,0.04,0.97
+593,Game Title 593,PC,2015,Shooter,Sony,0.89,0.98,0.31,0.06,2.24
+594,Game Title 594,XOne,2025,Simulation,Take-Two,0.4,0.34,0.18,0.25,1.17
+595,Game Title 595,XOne,2013,Simulation,Sony,0.4,0.64,0.28,0.29,1.61
+596,Game Title 596,Wii,2016,Action,Nintendo,0.79,0.35,0.25,0.21,1.6
+597,Game Title 597,PS4,2016,Platform,Activision,1.61,0.21,0.06,0.1,1.98
+598,Game Title 598,Wii,2021,Shooter,Nintendo,0.08,0.49,0.01,0.09,0.67
+599,Game Title 599,PS4,2024,Simulation,Bethesda,0.74,0.67,0.11,0.15,1.67
+600,Game Title 600,PS3,2015,Platform,Electronic Arts,0.6,0.26,0.07,0.05,0.98
+601,Game Title 601,PS3,2021,Simulation,Take-Two,1.39,0.92,0.08,0.07,2.46
+602,Game Title 602,PS4,2015,Simulation,Activision,1.03,0.02,0.12,0.09,1.26
+603,Game Title 603,PC,2019,Simulation,Activision,0.13,0.39,0.14,0.21,0.87
+604,Game Title 604,Wii,2019,Misc,Bethesda,0.11,0.29,0.37,0.09,0.86
+605,Game Title 605,3DS,2025,Simulation,Take-Two,0.78,0.09,0.19,0.32,1.38
+606,Game Title 606,PS3,2012,Simulation,Bethesda,1.26,0.43,0.16,0.3,2.15
+607,Game Title 607,PC,2022,Action,Nintendo,0.47,0.87,0.06,0.23,1.63
+608,Game Title 608,PS3,2013,Shooter,Ubisoft,0.1,0.53,0.21,0.17,1.01
+609,Game Title 609,Wii,2016,Action,Electronic Arts,0.88,1.41,0.05,0.25,2.59
+610,Game Title 610,3DS,2013,Shooter,Nintendo,0.28,0.98,0.21,0.01,1.48
+611,Game Title 611,PS4,2012,Sports,Bethesda,0.06,0.09,0.0,0.11,0.26
+612,Game Title 612,PS3,2023,Simulation,Sony,0.37,0.4,0.04,0.01,0.82
+613,Game Title 613,PS3,2018,Racing,Bethesda,1.47,0.21,0.21,0.07,1.96
+614,Game Title 614,Wii,2014,Racing,Sony,1.18,0.74,0.13,0.26,2.31
+615,Game Title 615,XOne,2023,Sports,Sony,0.68,0.57,0.32,0.1,1.67
+616,Game Title 616,Switch,2010,Misc,Sony,0.44,0.9,0.51,0.14,1.99
+617,Game Title 617,X360,2025,Racing,Nintendo,0.28,0.82,0.02,0.21,1.33
+618,Game Title 618,Switch,2014,Racing,Nintendo,0.72,0.17,0.4,0.05,1.34
+619,Game Title 619,3DS,2014,Role-Playing,Sega,1.22,0.67,0.14,0.1,2.13
+620,Game Title 620,PS4,2023,Platform,Electronic Arts,0.05,0.77,0.01,0.12,0.95
+621,Game Title 621,PS4,2013,Shooter,Activision,0.1,0.26,0.2,0.13,0.69
+622,Game Title 622,Switch,2013,Shooter,Ubisoft,0.52,0.23,0.46,0.01,1.22
+623,Game Title 623,XOne,2021,Action,Electronic Arts,0.55,0.51,0.25,0.08,1.39
+624,Game Title 624,Wii,2025,Racing,Sony,0.79,0.21,0.06,0.08,1.14
+625,Game Title 625,Switch,2021,Sports,Nintendo,1.3,0.62,0.07,0.01,2.0
+626,Game Title 626,3DS,2017,Platform,Sega,1.03,0.52,0.09,0.32,1.96
+627,Game Title 627,Switch,2014,Simulation,Electronic Arts,1.0,0.68,0.01,0.04,1.73
+628,Game Title 628,PC,2014,Action,Bethesda,0.99,0.51,0.29,0.03,1.82
+629,Game Title 629,XOne,2014,Action,Electronic Arts,0.13,1.25,0.07,0.1,1.55
+630,Game Title 630,X360,2022,Shooter,Sony,0.78,0.34,0.38,0.15,1.65
+631,Game Title 631,Switch,2016,Misc,Sony,0.42,0.19,0.02,0.15,0.78
+632,Game Title 632,Wii,2015,Sports,Electronic Arts,0.56,0.03,0.52,0.04,1.15
+633,Game Title 633,Wii,2015,Sports,Sega,0.96,0.39,0.63,0.2,2.18
+634,Game Title 634,Wii,2025,Action,Take-Two,0.26,0.26,0.34,0.19,1.05
+635,Game Title 635,X360,2011,Racing,Sega,0.69,0.84,0.33,0.18,2.04
+636,Game Title 636,X360,2018,Racing,Sega,0.25,0.13,0.52,0.01,0.91
+637,Game Title 637,PS3,2025,Simulation,Bethesda,0.75,0.48,0.63,0.02,1.88
+638,Game Title 638,PS3,2011,Racing,Activision,0.35,0.95,0.43,0.17,1.9
+639,Game Title 639,XOne,2011,Role-Playing,Sony,1.49,0.12,0.23,0.52,2.36
+640,Game Title 640,XOne,2023,Shooter,Sega,1.08,0.11,0.67,0.04,1.9
+641,Game Title 641,PS3,2012,Platform,Take-Two,0.44,1.75,0.16,0.34,2.69
+642,Game Title 642,X360,2019,Platform,Take-Two,0.53,0.68,0.52,0.34,2.07
+643,Game Title 643,PS3,2018,Simulation,Activision,0.65,1.04,0.16,0.0,1.85
+644,Game Title 644,PS3,2010,Misc,Sony,1.31,0.32,0.03,0.21,1.87
+645,Game Title 645,PC,2011,Role-Playing,Sega,0.2,0.23,0.34,0.01,0.78
+646,Game Title 646,Switch,2015,Role-Playing,Bethesda,0.13,0.47,0.16,0.18,0.94
+647,Game Title 647,PC,2016,Role-Playing,Sega,1.24,0.01,0.07,0.19,1.51
+648,Game Title 648,XOne,2023,Simulation,Electronic Arts,0.63,0.11,0.35,0.09,1.18
+649,Game Title 649,XOne,2010,Role-Playing,Ubisoft,0.37,0.59,0.36,0.3,1.62
+650,Game Title 650,Switch,2015,Role-Playing,Sony,0.6,0.16,0.11,0.39,1.26
+651,Game Title 651,Wii,2016,Shooter,Take-Two,0.53,0.47,0.26,0.49,1.75
+652,Game Title 652,PC,2013,Action,Ubisoft,0.01,0.61,0.15,0.33,1.1
+653,Game Title 653,Wii,2024,Role-Playing,Sony,0.18,1.17,0.03,0.14,1.52
+654,Game Title 654,XOne,2011,Simulation,Activision,0.12,0.19,0.11,0.23,0.65
+655,Game Title 655,Switch,2019,Racing,Ubisoft,0.86,0.86,0.09,0.3,2.11
+656,Game Title 656,Switch,2024,Sports,Take-Two,1.36,0.18,0.36,0.32,2.22
+657,Game Title 657,X360,2013,Role-Playing,Electronic Arts,0.52,1.34,0.47,0.06,2.39
+658,Game Title 658,XOne,2025,Simulation,Take-Two,0.01,0.21,0.02,0.11,0.35
+659,Game Title 659,X360,2024,Shooter,Ubisoft,0.04,0.4,0.03,0.01,0.48
+660,Game Title 660,3DS,2010,Racing,Ubisoft,1.28,0.78,0.34,0.03,2.43
+661,Game Title 661,PS3,2017,Action,Nintendo,1.0,0.53,0.01,0.03,1.57
+662,Game Title 662,Wii,2014,Sports,Electronic Arts,0.75,0.4,0.32,0.16,1.63
+663,Game Title 663,XOne,2016,Shooter,Activision,0.49,0.85,0.33,0.02,1.69
+664,Game Title 664,X360,2020,Platform,Electronic Arts,0.39,0.34,0.4,0.18,1.31
+665,Game Title 665,PS3,2013,Action,Electronic Arts,1.19,0.7,0.05,0.05,1.99
+666,Game Title 666,PS3,2025,Simulation,Bethesda,2.11,1.1,0.44,0.17,3.82
+667,Game Title 667,X360,2020,Sports,Sega,0.37,0.03,0.33,0.12,0.85
+668,Game Title 668,Wii,2024,Platform,Nintendo,0.51,0.27,0.25,0.14,1.17
+669,Game Title 669,XOne,2024,Simulation,Electronic Arts,0.1,0.4,0.14,0.22,0.86
+670,Game Title 670,Switch,2022,Sports,Bethesda,1.1,0.96,0.04,0.04,2.14
+671,Game Title 671,XOne,2011,Racing,Sony,0.23,0.36,0.39,0.14,1.12
+672,Game Title 672,PC,2020,Sports,Sony,1.38,0.25,0.0,0.02,1.65
+673,Game Title 673,PC,2021,Role-Playing,Sega,1.45,0.14,0.2,0.2,1.99
+674,Game Title 674,Wii,2024,Misc,Activision,0.62,0.43,0.56,0.14,1.75
+675,Game Title 675,3DS,2024,Platform,Ubisoft,0.82,0.55,0.05,0.24,1.66
+676,Game Title 676,PS3,2022,Action,Take-Two,0.3,0.76,0.03,0.2,1.29
+677,Game Title 677,PS4,2017,Sports,Nintendo,1.19,0.14,0.13,0.0,1.46
+678,Game Title 678,XOne,2010,Action,Activision,0.55,0.77,0.47,0.06,1.85
+679,Game Title 679,Wii,2024,Racing,Bethesda,0.01,0.22,0.15,0.06,0.44
+680,Game Title 680,Wii,2020,Platform,Ubisoft,0.34,0.79,0.19,0.16,1.48
+681,Game Title 681,PC,2013,Platform,Electronic Arts,0.59,0.02,0.53,0.2,1.34
+682,Game Title 682,3DS,2021,Platform,Ubisoft,1.69,0.28,0.02,0.02,2.01
+683,Game Title 683,PC,2025,Sports,Activision,0.58,1.39,0.24,0.04,2.25
+684,Game Title 684,X360,2021,Misc,Sega,0.81,0.75,0.2,0.09,1.85
+685,Game Title 685,PS4,2020,Platform,Electronic Arts,2.1,0.02,0.28,0.08,2.48
+686,Game Title 686,3DS,2010,Shooter,Sega,0.75,0.35,0.22,0.09,1.41
+687,Game Title 687,X360,2018,Misc,Nintendo,1.12,0.79,0.32,0.02,2.25
+688,Game Title 688,3DS,2010,Simulation,Nintendo,0.22,0.04,0.69,0.18,1.13
+689,Game Title 689,Switch,2017,Sports,Electronic Arts,0.1,0.73,0.22,0.16,1.21
+690,Game Title 690,Switch,2017,Platform,Nintendo,0.44,0.39,0.28,0.09,1.2
+691,Game Title 691,PS3,2025,Sports,Electronic Arts,0.78,0.45,0.13,0.09,1.45
+692,Game Title 692,Switch,2018,Racing,Sony,0.16,0.17,0.66,0.17,1.16
+693,Game Title 693,Switch,2013,Misc,Activision,0.06,0.21,0.29,0.31,0.87
+694,Game Title 694,X360,2021,Simulation,Bethesda,0.96,0.65,0.17,0.17,1.95
+695,Game Title 695,PC,2016,Platform,Electronic Arts,0.59,0.39,0.01,0.24,1.23
+696,Game Title 696,PS4,2016,Sports,Activision,0.52,0.06,0.29,0.16,1.03
+697,Game Title 697,XOne,2025,Shooter,Electronic Arts,0.22,0.01,0.28,0.28,0.79
+698,Game Title 698,PS3,2021,Action,Nintendo,0.29,0.57,0.06,0.01,0.93
+699,Game Title 699,Wii,2015,Shooter,Sony,1.07,0.46,0.2,0.08,1.81
+700,Game Title 700,Wii,2022,Role-Playing,Electronic Arts,0.57,0.08,0.23,0.04,0.92
+701,Game Title 701,Switch,2016,Simulation,Sega,0.79,0.93,0.15,0.17,2.04
+702,Game Title 702,Switch,2024,Role-Playing,Take-Two,0.37,0.42,0.58,0.29,1.66
+703,Game Title 703,XOne,2011,Action,Electronic Arts,0.07,0.1,0.25,0.14,0.56
+704,Game Title 704,XOne,2024,Racing,Electronic Arts,0.42,0.18,0.3,0.0,0.9
+705,Game Title 705,X360,2016,Shooter,Take-Two,0.65,0.39,0.14,0.36,1.54
+706,Game Title 706,PC,2012,Platform,Bethesda,1.04,0.4,0.23,0.16,1.83
+707,Game Title 707,Wii,2020,Role-Playing,Sony,0.83,0.38,0.26,0.24,1.71
+708,Game Title 708,XOne,2012,Shooter,Activision,0.55,0.11,0.5,0.02,1.18
+709,Game Title 709,Wii,2022,Misc,Nintendo,0.4,0.2,0.25,0.16,1.01
+710,Game Title 710,PC,2018,Misc,Sony,1.06,0.4,0.09,0.06,1.61
+711,Game Title 711,XOne,2019,Role-Playing,Sega,0.11,0.8,0.37,0.0,1.28
+712,Game Title 712,3DS,2010,Simulation,Activision,1.31,0.07,0.44,0.04,1.86
+713,Game Title 713,X360,2017,Action,Electronic Arts,0.48,0.18,0.23,0.08,0.97
+714,Game Title 714,PS4,2020,Misc,Electronic Arts,0.06,0.0,0.1,0.21,0.37
+715,Game Title 715,PS4,2024,Action,Sony,0.37,0.34,0.03,0.14,0.88
+716,Game Title 716,PC,2011,Simulation,Activision,0.31,0.44,0.24,0.17,1.16
+717,Game Title 717,XOne,2012,Role-Playing,Bethesda,0.32,0.68,0.11,0.03,1.14
+718,Game Title 718,PS4,2014,Role-Playing,Sega,0.63,1.09,0.25,0.18,2.15
+719,Game Title 719,PS4,2023,Action,Electronic Arts,1.69,0.57,0.55,0.08,2.89
+720,Game Title 720,X360,2020,Sports,Activision,1.14,0.61,0.09,0.14,1.98
+721,Game Title 721,3DS,2024,Shooter,Electronic Arts,0.02,0.03,0.11,0.19,0.35
+722,Game Title 722,PS4,2011,Shooter,Activision,1.13,0.61,0.04,0.06,1.84
+723,Game Title 723,Switch,2014,Simulation,Ubisoft,0.04,0.69,0.43,0.09,1.25
+724,Game Title 724,Wii,2025,Racing,Sega,0.14,0.71,0.17,0.01,1.03
+725,Game Title 725,XOne,2018,Racing,Take-Two,0.38,0.09,0.49,0.34,1.3
+726,Game Title 726,XOne,2011,Misc,Take-Two,0.2,0.34,0.15,0.25,0.94
+727,Game Title 727,Wii,2022,Misc,Ubisoft,0.3,0.67,0.09,0.02,1.08
+728,Game Title 728,XOne,2012,Sports,Bethesda,0.73,0.13,0.05,0.07,0.98
+729,Game Title 729,X360,2010,Sports,Bethesda,0.17,0.13,0.62,0.45,1.37
+730,Game Title 730,PS4,2024,Misc,Activision,0.66,1.55,0.25,0.06,2.52
+731,Game Title 731,PS4,2010,Shooter,Nintendo,1.0,0.21,0.29,0.2,1.7
+732,Game Title 732,Switch,2017,Action,Activision,0.59,0.44,0.14,0.06,1.23
+733,Game Title 733,PS4,2022,Misc,Sega,1.26,0.56,0.13,0.06,2.01
+734,Game Title 734,PS4,2021,Simulation,Take-Two,0.59,0.35,0.34,0.07,1.35
+735,Game Title 735,3DS,2012,Role-Playing,Nintendo,0.07,0.47,0.15,0.21,0.9
+736,Game Title 736,Switch,2016,Simulation,Sony,1.45,1.17,0.06,0.44,3.12
+737,Game Title 737,3DS,2018,Shooter,Electronic Arts,0.15,0.51,0.21,0.15,1.02
+738,Game Title 738,Switch,2019,Misc,Take-Two,0.37,0.63,0.64,0.09,1.73
+739,Game Title 739,PS3,2015,Action,Activision,0.54,0.19,0.05,0.04,0.82
+740,Game Title 740,PS4,2024,Shooter,Bethesda,0.58,0.52,0.12,0.16,1.38
+741,Game Title 741,PC,2016,Platform,Sony,0.51,0.56,0.13,0.15,1.35
+742,Game Title 742,PC,2018,Racing,Activision,1.83,0.32,0.31,0.1,2.56
+743,Game Title 743,X360,2019,Misc,Bethesda,0.13,0.85,0.64,0.06,1.68
+744,Game Title 744,Switch,2019,Action,Sony,1.09,0.35,0.29,0.22,1.95
+745,Game Title 745,PS4,2016,Role-Playing,Bethesda,1.4,0.37,0.39,0.26,2.42
+746,Game Title 746,PC,2019,Sports,Activision,0.18,0.73,0.24,0.08,1.23
+747,Game Title 747,Wii,2020,Misc,Take-Two,0.7,0.11,0.03,0.1,0.94
+748,Game Title 748,PC,2017,Action,Activision,1.21,0.31,0.4,0.07,1.99
+749,Game Title 749,XOne,2025,Simulation,Sony,1.91,0.05,0.15,0.02,2.13
+750,Game Title 750,PS3,2010,Action,Take-Two,0.26,0.51,0.16,0.24,1.17
+751,Game Title 751,Wii,2011,Simulation,Ubisoft,0.79,0.88,0.22,0.12,2.01
+752,Game Title 752,PS4,2013,Sports,Sega,0.11,0.6,0.18,0.06,0.95
+753,Game Title 753,X360,2024,Role-Playing,Activision,0.2,0.9,0.57,0.33,2.0
+754,Game Title 754,X360,2023,Sports,Electronic Arts,0.87,0.01,0.01,0.24,1.13
+755,Game Title 755,Switch,2020,Racing,Sony,0.14,0.11,0.34,0.14,0.73
+756,Game Title 756,X360,2014,Role-Playing,Activision,0.4,0.62,0.52,0.07,1.61
+757,Game Title 757,PS4,2011,Racing,Sony,0.03,0.01,0.45,0.21,0.7
+758,Game Title 758,PS3,2021,Platform,Take-Two,0.64,0.61,0.21,0.28,1.74
+759,Game Title 759,PS3,2014,Sports,Sega,0.83,0.09,0.39,0.3,1.61
+760,Game Title 760,X360,2022,Sports,Electronic Arts,0.37,0.22,0.47,0.03,1.09
+761,Game Title 761,PS3,2014,Racing,Take-Two,0.01,0.8,0.32,0.0,1.13
+762,Game Title 762,X360,2023,Action,Bethesda,0.64,0.13,0.58,0.07,1.42
+763,Game Title 763,XOne,2023,Racing,Activision,0.69,0.0,0.01,0.1,0.8
+764,Game Title 764,PC,2016,Shooter,Bethesda,0.03,0.18,0.29,0.24,0.74
+765,Game Title 765,3DS,2016,Platform,Nintendo,0.51,0.58,0.23,0.01,1.33
+766,Game Title 766,PS4,2024,Racing,Sega,1.33,0.72,0.09,0.31,2.45
+767,Game Title 767,XOne,2014,Sports,Electronic Arts,1.2,1.09,0.09,0.15,2.53
+768,Game Title 768,PS4,2022,Sports,Electronic Arts,0.98,0.79,0.31,0.02,2.1
+769,Game Title 769,X360,2013,Platform,Sony,0.71,0.06,0.32,0.11,1.2
+770,Game Title 770,PC,2023,Simulation,Electronic Arts,0.34,1.29,0.18,0.47,2.28
+771,Game Title 771,X360,2022,Action,Nintendo,0.8,0.38,0.2,0.34,1.72
+772,Game Title 772,PC,2021,Role-Playing,Ubisoft,0.52,0.99,0.46,0.07,2.04
+773,Game Title 773,X360,2011,Role-Playing,Take-Two,0.47,0.39,0.11,0.19,1.16
+774,Game Title 774,PS3,2021,Racing,Bethesda,0.12,0.06,0.13,0.07,0.38
+775,Game Title 775,Wii,2017,Simulation,Activision,1.26,0.22,0.45,0.48,2.41
+776,Game Title 776,X360,2019,Simulation,Nintendo,1.17,0.22,0.22,0.0,1.61
+777,Game Title 777,Wii,2012,Shooter,Activision,0.56,0.54,0.18,0.06,1.34
+778,Game Title 778,XOne,2024,Shooter,Nintendo,0.65,0.87,0.33,0.1,1.95
+779,Game Title 779,Wii,2024,Racing,Bethesda,1.77,0.24,0.15,0.13,2.29
+780,Game Title 780,X360,2016,Racing,Activision,0.95,0.53,0.28,0.28,2.04
+781,Game Title 781,Wii,2014,Misc,Electronic Arts,0.69,0.18,0.27,0.17,1.31
+782,Game Title 782,X360,2012,Simulation,Nintendo,0.17,0.77,0.11,0.29,1.34
+783,Game Title 783,PS4,2019,Action,Activision,0.14,0.04,0.33,0.08,0.59
+784,Game Title 784,X360,2011,Misc,Electronic Arts,0.11,0.75,0.38,0.04,1.28
+785,Game Title 785,3DS,2017,Racing,Nintendo,1.52,0.28,0.15,0.2,2.15
+786,Game Title 786,PS3,2025,Racing,Activision,0.64,0.1,0.07,0.08,0.89
+787,Game Title 787,Wii,2015,Role-Playing,Ubisoft,0.09,0.73,0.11,0.08,1.01
+788,Game Title 788,XOne,2014,Action,Electronic Arts,0.71,1.19,0.32,0.24,2.46
+789,Game Title 789,Switch,2017,Platform,Electronic Arts,0.51,0.33,0.08,0.1,1.02
+790,Game Title 790,PC,2022,Simulation,Nintendo,0.59,0.62,0.44,0.23,1.88
+791,Game Title 791,PS4,2023,Simulation,Bethesda,1.17,0.52,0.17,0.26,2.12
+792,Game Title 792,3DS,2017,Action,Electronic Arts,1.43,0.46,0.11,0.02,2.02
+793,Game Title 793,XOne,2024,Racing,Electronic Arts,0.42,0.29,0.83,0.12,1.66
+794,Game Title 794,3DS,2017,Sports,Bethesda,0.12,0.37,0.03,0.23,0.75
+795,Game Title 795,PS3,2018,Platform,Electronic Arts,0.36,0.23,0.44,0.23,1.26
+796,Game Title 796,PC,2025,Racing,Activision,0.69,0.16,0.32,0.28,1.45
+797,Game Title 797,3DS,2019,Sports,Sega,0.45,0.76,0.01,0.01,1.23
+798,Game Title 798,Switch,2010,Action,Sega,0.64,0.76,0.33,0.03,1.76
+799,Game Title 799,3DS,2020,Sports,Activision,0.04,0.05,0.21,0.28,0.58
+800,Game Title 800,Wii,2016,Sports,Sega,0.86,0.92,0.14,0.16,2.08
